@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/brentthorne/posterdown/master/images/betterhexlogo.png)### ¡Bienvenido a la wiki del paquete curveLac!
+### ¡Bienvenido a la wiki del paquete curveLac!
