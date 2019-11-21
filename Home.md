@@ -1,1 +1,1 @@
-### ¡Bienvenido a la wiki del paquete curveLac! <div style="width:50%">![](https://raw.githubusercontent.com/Leo4Luffy/curveLac/master/Imagenes/curveLac_hex.png)</div>
+### ¡Bienvenido a la wiki del paquete curveLac! ![](https://raw.githubusercontent.com/Leo4Luffy/curveLac/master/Imagenes/curveLac_hex.png){:.some-css-class width="50"}
