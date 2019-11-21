@@ -1,1 +1,1 @@
-# ¡Bienvenido a la wiki del paquete curveLac!
+### ¡Bienvenido a la wiki del paquete curveLac!
