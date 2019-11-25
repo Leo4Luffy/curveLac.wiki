@@ -4,5 +4,15 @@ Para describir las curvas de lactancia se pueden utilizar los modelos matemátic
 
 |Modelo|Ecuación|
 |---|---|
-|Lineal|<img src="https://latex.codecogs.com/svg.latex?\Large&space;ỵ̣_{i}=\beta_{0}+\beta_{1}t"/>|
-|Cuadrático|<img src="https://latex.codecogs.com/svg.latex?\Large&space;ỵ̣_{i}=\beta_{0}+\beta_{1}t-\beta_{2}t^{2}"/>|
+|Lineal|<img src="https://latex.codecogs.com/svg.latex?\Large&space;ỵ̣_{t}=\beta_{0}+\beta_{1}t"/> 📝|
+|Cuadrático|<img src="https://latex.codecogs.com/svg.latex?\Large&space;ỵ̣_{t}=\beta_{0}+\beta_{1}t-\beta_{2}t^{2}"/>|
+
+📝 <img src="https://latex.codecogs.com/svg.latex?\Large&space;y_{t}"/> es la producción de leche medida en el día <img src="https://latex.codecogs.com/svg.latex?\Large&space;t"/> de lactancia; <img src="https://latex.codecogs.com/svg.latex?\Large&space;\beta_{i}"/> son los parámetros a estimar de la curva de lactancia.
+<br>
+<br>
+
+Los modelos anteriores permiten calcular los parámetros que caracterizan la forma de la curva de lactancia:
+- [x] **Modelo lineal**
+
+    - Pico de lactancia    
+
