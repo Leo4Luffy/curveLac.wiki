@@ -12,7 +12,11 @@ Para describir las curvas de lactancia se pueden utilizar los modelos matemátic
 <br>
 
 Los modelos anteriores permiten calcular los parámetros que caracterizan la forma de la curva de lactancia:
-- [x] **Modelo lineal**
 
-    - Pico de lactancia    
+- [x] **Modelo cuadrático**
+
+- Pico de lactancia:
+> <img src="https://latex.codecogs.com/svg.latex?\Large&space;t_{pico}=\frac{\beta_{1}}{2\beta_{2}}"/>
+- Producción de leche máxima:
+> <img src="https://latex.codecogs.com/svg.latex?\Large&space;y_{max}=\beta_{0}+\frac{\beta_{1}}{2\beta_{2}}-\frac{\beta_{1}}{2}"/>
 
