@@ -1,6 +1,7 @@
-### ¡Bienvenido a la wiki del paquete curveLac! 
+### ¡Bienvenido a la wiki del paquete curveLac!
 ***
-<img src="https://raw.githubusercontent.com/Leo4Luffy/curveLac/master/Imagenes/curveLac_hex.png" width="180" height="200">
+
+<img src="https://raw.githubusercontent.com/Leo4Luffy/curveLac/master/Imagenes/curveLac_hex.png" align="right" width="180" height="200">
 
 La evolución de la producción de leche, desde el fin de la fase calostral hasta el momento del secado, se puede representar gráficamente mediante una **curva de lactancia**. En animales productores de leche :cow2::sheep::water_buffalo::goat:, la curva de lactancia se caracteriza típicamente por una fase de ascenso, un período de máxima producción, seguido de una fase de descenso continuo en la producción.
 
