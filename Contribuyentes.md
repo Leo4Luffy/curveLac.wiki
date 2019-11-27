@@ -1,3 +1,6 @@
+### ¡Bienvenido a la wiki del paquete curveLac!
+***
+
 El equipo de desarrollo de ***curveLac*** son:
 
 + [Jorge Leonardo López Martínez](https://leo4luffy.github.io/)
